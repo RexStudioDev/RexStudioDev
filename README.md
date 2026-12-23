@@ -1,67 +1,61 @@
-# 👋 Hey, I'm Rex
+# RexDev
 
-### Android Developer · Builder · Tech Enthusiast
+**Android Developer | Software Developer**
 
-> One small step, towards a high hill.
+I'm a developer interested in building practical software, exploring new technologies, and solving problems through code.
 
-I enjoy building applications, exploring new technologies, and turning ideas into real projects.
+My primary focus is Android development, particularly with Kotlin and Jetpack Compose. I enjoy working on projects that involve application architecture, modular systems, and user interface development.
 
----
+## Featured Project
 
-### 🚀 Featured Project
+### RexAps
+[Repository](https://github.com/RexStudioDev/RexAps)
 
-<a href="https://github.com/mlf167937-svg/RexAps">
-  <h3>⚡ RexAps</h3>
-</a>
+An all-in-one modular Android application designed to bring multiple tools and utilities into a single workspace.
 
-**An all-in-one modular Android workspace.**
+Built with Kotlin and Jetpack Compose, RexAps is organized into independent modules, each serving a different purpose.
 
-RexAps brings multiple tools and experiences together in one Android application, built with Kotlin and Jetpack Compose.
+Some of its modules include:
+- **RexFox** — Web browser
+- **RexCoder** — Code editor and terminal
+- **RexGit** — Git and GitHub integration
+- **RexManager** — File management
+- **RexMusic** — Music player
+- **RexNux** — Linux environment
+- **RexWARP** — Network utilities
+- **RexMonitor** — Device monitoring
 
-**Main modules:**
-- 🌐 RexFox — Web Browser
-- 💻 RexCoder — Code Editor & Terminal
-- 🔗 RexGit — Git & GitHub Integration
-- 🛠️ RexTools — Web & Media Utilities
-- 🖥️ RexPanel — Server Management
-- 📁 RexManager — File Manager
-- 🎵 RexMusic — Music Player
-- 🐧 RexNux — Linux Environment
-- 🌍 RexWARP — Network Tools
-- 📊 RexMonitor — Device Monitoring
-- 🎮 RexSpaceX — Gaming Space
+The project reflects my interest in modular application development and building integrated software experiences.
 
----
+## Technical Skills
 
-### 🧰 Tech Stack
+**Languages**
+- Kotlin
 
-<p>
-  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Jetpack_Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</p>
+**Android Development**
+- Android SDK
+- Jetpack Compose
+- Material 3
+- AndroidX
 
----
+**Tools & Technologies**
+- Git
+- GitHub
+- Android Studio
+- Kotlin Coroutines
+- Room
+- DataStore
 
-### 🏢 My Space
+## Current Focus
 
-- **RexDev** — Personal developer identity.
-- **Rex Studio** — My project and development brand.
+- Improving my Android development skills.
+- Building and maintaining RexAps.
+- Learning better software architecture and development practices.
 
----
+## Projects
 
-### 📌 Currently
-
-- Building and improving RexAps.
-- Exploring Android development.
-- Experimenting with new ideas and technologies.
+More projects and experiments are available in my repositories.
 
 ---
 
-<p align="center">
-  <i>"One small step, towards a high hill."</i>
-  <br/><br/>
-  ⭐ Thanks for visiting my profile!
-</p>
+*Building, learning, and improving — one project at a time.*

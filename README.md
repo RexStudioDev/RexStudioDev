@@ -1,4 +1,4 @@
-# 👋 Hey, I'm RexDev
+# 👋 Hey, I'm Rex
 
 ### Android Developer · Builder · Tech Enthusiast
 
